@@ -84,4 +84,15 @@ Call the "audioControl" function and pass in your desired audio, like in this ex
         />`
 
 
+Make sure to insert the "stopAllAudio" function into your assetClicked function right before your switch statement, like so: 
+` follow the code below
+
+    narrationBox.innerHTML = ""
+
+    stopAllAudio()
+
+    switch (clicked) {
+      case "boatPainting":`
+
+
 
