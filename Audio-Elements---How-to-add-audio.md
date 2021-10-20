@@ -44,7 +44,28 @@ When creating your Howl object, make sure to include
 
 ## Your Audio Files Are Now Created!
 
-Now all you have to do is invoke them. Call the "audioControl" function and pass in your desired audio, like in this example:
+Now all you have to do is invoke them. 
+
+Create the following two functions below your audio object:
+
+`  const audioControl = (specifiedSound) => {
+      playingAudio = specifiedSound
+      !specifiedSound.playing() ? specifiedSound.play() : specifiedSound.stop() 
+  }`
+
+
+`  const stopAllAudio = () => {
+    if(playingAudio !== "none"){
+      playingAudio.stop()
+    }
+  }`
+
+PlayingAudio must be defined globally at the top of your scene, before you start defining your functional component. It should be defined like so:
+
+`let playingAudio = "none"`
+
+
+Call the "audioControl" function and pass in your desired audio, like in this example:
 
 `<img
           src={cassettePlayer}
@@ -63,13 +84,4 @@ Now all you have to do is invoke them. Call the "audioControl" function and pass
         />`
 
 
-The "audioControl" function should already be defined for you. Here it is just in case:
 
-`const audioControl = (specifiedSound) => {
-playingAudio = specifiedSound;
-!specifiedSound.playing() ? specifiedSound.play() : specifiedSound.stop(); 
-}`
-
-Note, playingAudio must be defined globally at the top of your scene. It should be defined like so:
-
-`let playingAudio = "none"`
