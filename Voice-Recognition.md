@@ -8,6 +8,7 @@ Speech recognition plays a major role in our app, you'll find multiple instances
 
 To begin using SpeechRecognition, and the useSpeechRecognition hook, first install both using:
  `npm i react-speech-recognition` 
+
 then import it into your file as follows:
  `import SpeechRecognition , {useSpeechRecognition } from "react-speech-recognition";`
 
