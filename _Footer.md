@@ -1,0 +1,1 @@
+Thanks for checking out our game, and happy haunting!
